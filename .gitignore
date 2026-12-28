@@ -1,0 +1,6 @@
+*.[pP][nN][gG]
+*.zip
+*.pem
+.env*
+node_modules/
+test-results/
